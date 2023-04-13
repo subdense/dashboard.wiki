@@ -1,3 +1,3 @@
 Welcome to the dashboard wiki!
 
-Concept definition : ConceptDefinition
+[Concept definition | Concepts]
