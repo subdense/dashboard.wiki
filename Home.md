@@ -6,3 +6,7 @@ _Discussions on concepts, definitions, and their relation to datasources_
 [[Suburb]]
 
 [[Densification]]
+
+
+## Data
+_Collecting data for comparative analysis_
