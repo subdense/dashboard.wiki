@@ -10,3 +10,5 @@ _Discussions on concepts, definitions, and their relation to datasources_
 
 ## Data
 _Collecting data for comparative analysis_
+
+[[From brain storming indicators to data]]
