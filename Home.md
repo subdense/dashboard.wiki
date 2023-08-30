@@ -1,17 +1,8 @@
-Welcome to the dashboard wiki!
+Welcome to the subdense/dashboard git
 
-## Concepts 
-_Discussions on concepts, definitions, and their relation to datasources_
+This is a prototype designed during a collaborative research projets, ORA7 SUBDENSE 2023-2025, dedicated to the study of suburban densification through six specific cities in Europe (Dortmund, Frankfurt, Strasbourg, Toulouse, Bristol, Liverpool).
 
-[[Suburb]]
+The dashboard web pages : https://subdense.github.io/dashboard/ 
+More information on Subdense : https://bbv.raumplanung.tu-dortmund.de/research/projects/subdense/ 
 
-[[Densification]]
-
-
-## Data
-_Collecting data for comparative analysis_
-
-[[From brain storming indicators to data]]
-
-## Case study selection
-_which extent do our regions have?_
+_Note : discussions on concepts formerly hosted on the wiki are now with specific files in the Concept folder _
