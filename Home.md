@@ -5,4 +5,4 @@ This is a prototype designed during a collaborative research projets, ORA7 SUBDE
 The dashboard web pages : https://subdense.github.io/dashboard/ 
 More information on Subdense : https://bbv.raumplanung.tu-dortmund.de/research/projects/subdense/ 
 
-_Note : discussions on concepts formerly hosted on the wiki are now with specific files in the Concept folder _
+Note : discussions on concepts, formerly hosted on this wiki, can now be contributed to in the Concept folder of this dashboard or read through the website
